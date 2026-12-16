@@ -1,0 +1,10 @@
+# ECGB analysis and data preparation (versions used for all reported results; Python 3.13.7, Windows 11)
+# Install: python -m pip install -r requirements.txt
+# Exact environment of the clean-venv test: requirements-lock.txt. Figures/manuscript: requirements-figures.txt
+numpy==2.3.3
+pandas==2.3.2
+scipy==1.16.2
+pvlib==0.16.1
+pyarrow==26.0.1
+openpyxl==3.1.5
+requests==2.34.2

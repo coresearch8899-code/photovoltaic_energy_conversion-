@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article and this release."
+title: "ECGB analysis code, open input data and aggregate results for: Recalibrating transferred photovoltaic energy conversion models with limited field data"
+version: "v1.0-ECM-submission"
+date-released: "2026-12-15"
+license: MIT
+authors:
+  - family-names: "Saengsuwan"
+    given-names: "Thanapon"
+    affiliation: "Chiang Rai Rajabhat University"
+    orcid: "https://orcid.org/0000-0003-1283-5454"
+repository-code: "https://github.com/coresearch8899-code/photovoltaic_energy_conversion-"

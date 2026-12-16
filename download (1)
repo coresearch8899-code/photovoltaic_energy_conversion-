@@ -1,0 +1,18 @@
+# restricted data never leave the owner's machine
+data_restricted/
+data/meta_pvdaq_crh.json
+data/era5/900*.csv
+# Task 13 files: no redistribution licence stated; download locally
+data/iea_t13/
+# raw downloads and generated outputs
+data_raw/
+data_raw_ext/
+data/pvdaq_ext/*_std.csv
+work/
+work_open/
+tables/
+tables_open/
+figures/
+figures_open/
+__pycache__/
+*.pyc
