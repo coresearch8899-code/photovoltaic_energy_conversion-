@@ -1,0 +1,670 @@
+﻿
+=== p02_experiments.py
+ECGB: open-only mode (no restricted data); outputs in <release>\work_open
+1403 2823 days 265 {'u0': np.float64(29.362), 'u1': np.float64(1.804), 'k': np.float64(0.997), 'gamma': np.float64(-0.005), 'a': np.float64(0.047)}
+1422 5840 days 604 {'u0': np.float64(27.348), 'u1': np.float64(3.779), 'k': np.float64(0.959), 'gamma': np.float64(-0.003), 'a': np.float64(0.055)}
+1423 5141 days 468 {'u0': np.float64(31.003), 'u1': np.float64(3.193), 'k': np.float64(0.945), 'gamma': np.float64(-0.004), 'a': np.float64(0.01)}
+1429 6253 days 589 {'u0': np.float64(28.81), 'u1': np.float64(2.03), 'k': np.float64(1.008), 'gamma': np.float64(-0.004), 'a': np.float64(0.031)}
+4 6931 days 696 {'u0': np.float64(39.486), 'u1': np.float64(2.622), 'k': np.float64(0.9), 'gamma': np.float64(-0.002), 'a': np.float64(0.01)}
+10 6329 days 641 {'u0': np.float64(32.884), 'u1': np.float64(1.491), 'k': np.float64(0.91), 'gamma': np.float64(-0.003), 'a': np.float64(0.055)}
+50 6517 days 669 {'u0': np.float64(33.353), 'u1': np.float64(2.416), 'k': np.float64(1.112), 'gamma': np.float64(-0.004), 'a': np.float64(0.03)}
+1289 6418 days 674 {'u0': np.float64(34.656), 'u1': np.float64(0.998), 'k': np.float64(0.93), 'gamma': np.float64(-0.003), 'a': np.float64(0.083)}
+1278 7327 days 691 {'u0': np.float64(45.847), 'u1': np.float64(11.514), 'k': np.float64(0.604), 'gamma': np.float64(-0.0), 'a': np.float64(0.004)}
+1239 5645 days 554 {'u0': np.float64(80.0), 'u1': np.float64(19.154), 'k': np.float64(0.952), 'gamma': np.float64(-0.005), 'a': np.float64(0.107)}
+L2 skip 1403 266 0
+L2 skip 1423 174 341
+L2 done 19.26208186149597
+L3-L5 done 20.08767056465149
+L1 done {'case': 106, 'level': 'L1', 'src': 'IEC61853 lab', 'tgt': 'T13 module', 'n_days': 335, 'e0': np.float64(0.0149), 'ln_true_scale': np.float64(-0.0148), 'sig2_k3': 0.003, 'sig2_k7': 0.0014, 'sig2_k14': 0.0007, 'sig2_k30': 0.0005, 'sig2_k60': 0.0003, 'tm_rmse': 2.7278, 'tm_bias': -0.8777, 'e_th': np.float64(0.0048), 'e0_simple': np.float64(0.011), 'e0_measT': np.float64(0.0101), 'tau_lab': 0.008, 'seasonal_sd': 0.0138, 'seasonal_range': 0.0432}
+cases 107 windows 285154 time 415 s
+=== p02_experiments.py: exit 0, 417 s
+
+=== p06_thermal_qc.py
+ECGB: open-only mode (no restricted data); outputs in <release>\work_open
+minimal done 6 s
+base done 13 s
+strict done 19 s
+     qc           level  cases  e0_med  never  always  shrink  win_share
+minimal              L2     16  0.0286 0.0266  0.0457  0.0294     0.3125
+minimal              L3     12  0.0279 0.0279  0.0187  0.0132     0.7500
+minimal              L4     78  0.0734 0.0744  0.0356  0.0442     0.6795
+minimal              L5      0     NaN    NaN     NaN     NaN        NaN
+minimal boundary_oracle    106     NaN    NaN     NaN     NaN     0.2872
+minimal   boundary_oper    106     NaN    NaN     NaN     NaN     0.2162
+minimal  hours_retained  62931     NaN    NaN     NaN     NaN        NaN
+   base              L2     16  0.0117 0.0119  0.0144  0.0127     0.4375
+   base              L3     12  0.0196 0.0196  0.0105  0.0167     0.7500
+   base              L4     78  0.0667 0.0668  0.0195  0.0190     0.8590
+   base              L5      0     NaN    NaN     NaN     NaN        NaN
+   base boundary_oracle    106     NaN    NaN     NaN     NaN     0.3915
+   base   boundary_oper    106     NaN    NaN     NaN     NaN     0.0414
+   base  hours_retained  59224     NaN    NaN     NaN     NaN        NaN
+ strict              L2     16  0.0103 0.0104  0.0145  0.0085     0.3750
+ strict              L3     12  0.0184 0.0184  0.0095  0.0145     0.7500
+ strict              L4     78  0.0569 0.0568  0.0179  0.0179     0.8462
+ strict              L5      0     NaN    NaN     NaN     NaN        NaN
+ strict boundary_oracle    106     NaN    NaN     NaN     NaN     0.5876
+ strict   boundary_oper    106     NaN    NaN     NaN     NaN     0.1253
+ strict  hours_retained  53796     NaN    NaN     NaN     NaN        NaN
+          n  max_err_first  max_err_firstW  max_err_exact  r2_first
+level                                                              
+L2     14.0       0.000118        0.000091   2.569559e-16  0.996993
+L3     12.0       0.002003        0.001885   2.116363e-16  0.989731
+L4     69.0       0.009920        0.009327   2.081668e-16  0.994704
+unit         1278    1403
+gamma_pct                
+-0.60      0.5293  0.0530
+-0.55      0.4534  0.0100
+-0.50      0.3843  0.0000
+-0.45      0.3215  0.0200
+-0.40      0.2648  0.0673
+-0.35      0.2139  0.1393
+-0.30      0.1686  0.2338
+-0.25      0.1286  0.3487
+-0.20      0.0936  0.4822
+-0.15      0.0635  0.6324
+-0.10      0.0380  0.7980
+-0.05      0.0169  0.9774
+ 0.00      0.0000  1.1694
+unit
+1278    0.648858
+1403    0.883665
+Name: corr_T_G, dtype: float64
+ unit      first       last  valid_hours  daylight_hours  coverage  valid_days
+ 1403 2016-04-08 2016-12-31         2823            3105     0.909         266
+ 1422 2015-01-01 2016-12-28         5840            8088     0.722         624
+ 1423 2021-01-01 2022-12-31         5141            8145     0.631         515
+ 1429 2016-02-26 2017-10-31         6253            7125     0.878         592
+    4 2011-01-01 2012-12-31         6931            8150     0.850         698
+   10 2021-01-01 2022-12-31         6329            8139     0.778         644
+   50 1995-01-01 1996-12-31         6517            8149     0.800         681
+ 1289 2014-01-01 2015-12-31         6418            8141     0.788         688
+ 1278 2012-01-01 2013-12-31         7327            8171     0.897         694
+ 1239 2012-01-02 2013-12-12         5645            7923     0.712         559
+done 21 s
+=== p06_thermal_qc.py: exit 0, 33 s
+
+=== p09_r2.py
+ECGB: open-only mode (no restricted data); outputs in <release>\work_open
+sites: {'site_1229': '1229', 'site_1230': '1230', 'site_1231': '1231', 'site_1239': '1239', 'site_1277': '1277,1278', 'site_1403': '1403', 'site_1419': '1419', 'site_1422': '1422', 'site_1423': '1423', 'site_1429': '1429', 'site_2': '2,3', 'site_36': '36', 'site_4': '4,10,33,50,1289'}
+profiles 2 s
+py : <path> 
+RuntimeWarning: Mean of empty slice
+At line:1 char:341
++ ... 569\ECGB\release_test; py run_open_analysis.py *> run_log.txt; "exit  ...
++                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (<path> of empty slice:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+main cases 107 windows 285154 24 s
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+open cases 107 windows 285154 46 s
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+noflag cases 69 windows 179405 66 s
+chrono cases 8 windows 11909 67 s
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+main scenarios done 69 s
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+LOSO done 76 s
+QC minimal 84 s
+QC base 92 s
+QC strict 100 s
+external priors open: {'L2x': (-0.0022774895053588877, 0.0003502098123155996), 'L4x': (-0.004894199264368957, 0.04259659256327859)} R1 L2 prior: {'L2x': (-0.0022774895053588877, 0.0003502098123155996)}
+external cases 98 116 s
+external done 125 s
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<path> 
+RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+excluded shared-site targets: ['1277', '33']
+level  cases  targets  never_med  always_med  shrink_med  shrink_cc_med  never_p90  always_p90  shrink_cc_p90
+  L2x      6        3     0.0106      0.0306      0.0125         0.0126     0.0455      0.0947         0.0397
+  L4x     70        7     0.2140      0.0484      0.0486         0.0486     0.4535      0.1553         0.1498
+                 design level  k  cases  sites         a      b  med_diff  mean_diff  share_a_better      lo      hi  mean_lo  mean_hi
+                   core    L2 14     16      5    always  never    0.0095     0.0068          0.4375 -0.0098  0.0223  -0.0056   0.0170
+                   core    L2 14     16      5    shrink  never    0.0005    -0.0014          0.4375 -0.0059  0.0023  -0.0059   0.0006
+                   core    L2 14     16      5 shrink_cc  never    0.0007     0.0007          0.3750 -0.0052  0.0039  -0.0056   0.0037
+                   core    L2 14     16      5 shrink_cc always   -0.0035    -0.0061          0.7500 -0.0199  0.0005  -0.0176  -0.0000
+                   core    L2 14     16      5 shrink_cc shrink    0.0000     0.0021          0.0000  0.0000  0.0002   0.0001   0.0034
+                   core    L3 14     12      4    always  never   -0.0091    -0.0092          0.7500 -0.0245  0.0017  -0.0245   0.0017
+                   core    L3 14     12      4    shrink  never   -0.0035    -0.0034          0.5833 -0.0158  0.0011  -0.0158   0.0011
+                   core    L3 14     12      4 shrink_cc  never   -0.0082    -0.0085          0.7500 -0.0192  0.0011  -0.0192   0.0011
+                   core    L3 14     12      4 shrink_cc always   -0.0001     0.0007          0.5000 -0.0025  0.0071  -0.0025   0.0071
+                   core    L3 14     12      4 shrink_cc shrink    0.0000    -0.0051          0.1667 -0.0184  0.0037  -0.0184   0.0037
+                   core    L4 14     78      7    always  never   -0.0467    -0.1189          0.8590 -0.3102  0.0055  -0.3278  -0.0023
+                   core    L4 14     78      7    shrink  never   -0.0470    -0.1007          0.8718 -0.2464  0.0030  -0.2635  -0.0035
+                   core    L4 14     78      7 shrink_cc  never   -0.0470    -0.1162          0.8718 -0.3095  0.0030  -0.3273  -0.0035
+                   core    L4 14     78      7 shrink_cc always    0.0000     0.0027          0.4487 -0.0010  0.0000  -0.0012   0.0127
+                   core    L4 14     78      7 shrink_cc shrink    0.0000    -0.0155          0.1667 -0.0663  0.0000  -0.0638   0.0000
+             chrono_fwd    L2 14      8      5    always  never    0.0086     0.0106          0.2500 -0.0060  0.0513  -0.0029   0.0303
+             chrono_fwd    L2 14      8      5    shrink  never    0.0003     0.0001          0.5000 -0.0141  0.0100  -0.0078   0.0058
+             chrono_fwd    L2 14      8      5 shrink_cc  never    0.0003     0.0007          0.5000 -0.0121  0.0102  -0.0066   0.0058
+             chrono_fwd    L2 14      8      5 shrink_cc always   -0.0054    -0.0100          0.7500 -0.0434  0.0157  -0.0270   0.0019
+             chrono_fwd    L2 14      8      5 shrink_cc shrink    0.0000     0.0006          0.0000  0.0000  0.0020   0.0000   0.0012
+               external   L2x 14      8      3    always  never    0.0085     0.0102          0.3750 -0.0122  0.0254  -0.0122   0.0275
+               external   L2x 14      8      3    shrink  never   -0.0013    -0.0029          0.7500 -0.0069  0.0006  -0.0069   0.0007
+               external   L2x 14      8      3 shrink_cc  never   -0.0013    -0.0022          0.7500 -0.0062  0.0006  -0.0062   0.0008
+               external   L2x 14      8      3 shrink_cc always   -0.0107    -0.0124          0.7500 -0.0227  0.0081  -0.0267   0.0081
+               external   L2x 14      8      3 shrink_cc shrink    0.0000     0.0007          0.0000  0.0000  0.0027   0.0000   0.0027
+               external   L4x 14     90     13    always  never   -0.1408    -0.1638          0.9111 -0.2081 -0.0880  -0.2533  -0.0962
+               external   L4x 14     90     13    shrink  never   -0.1411    -0.1641          0.9111 -0.2037 -0.0878  -0.2529  -0.0982
+               external   L4x 14     90     13 shrink_cc  never   -0.1411    -0.1641          0.9111 -0.2037 -0.0878  -0.2529  -0.0982
+               external   L4x 14     90     13 shrink_cc always   -0.0000    -0.0003          0.5000 -0.0007  0.0004  -0.0045   0.0030
+               external   L4x 14     90     13 shrink_cc shrink    0.0000     0.0000          0.0000  0.0000  0.0000   0.0000   0.0001
+external_no_shared_site   L2x 14      6      2    always  never    0.0196     0.0142          0.3333     NaN     NaN      NaN      NaN
+external_no_shared_site   L2x 14      6      2    shrink  never   -0.0009    -0.0018          0.6667     NaN     NaN      NaN      NaN
+external_no_shared_site   L2x 14      6      2 shrink_cc  never   -0.0009    -0.0009          0.6667     NaN     NaN      NaN      NaN
+external_no_shared_site   L2x 14      6      2 shrink_cc always   -0.0183    -0.0151          0.6667     NaN     NaN      NaN      NaN
+external_no_shared_site   L2x 14      6      2 shrink_cc shrink    0.0000     0.0010          0.0000     NaN     NaN      NaN      NaN
+external_no_shared_site   L4x 14     70     13    always  never   -0.1368    -0.1693          0.8857 -0.3428 -0.0896  -0.2886  -0.0873
+external_no_shared_site   L4x 14     70     13    shrink  never   -0.1370    -0.1702          0.8857 -0.3415 -0.0897  -0.2868  -0.0903
+external_no_shared_site   L4x 14     70     13 shrink_cc  never   -0.1370    -0.1702          0.8857 -0.3415 -0.0897  -0.2867  -0.0903
+external_no_shared_site   L4x 14     70     13 shrink_cc always   -0.0000    -0.0009          0.5286 -0.0026  0.0006  -0.0068   0.0032
+external_no_shared_site   L4x 14     70     13 shrink_cc shrink    0.0000     0.0000          0.0000  0.0000  0.0000   0.0000   0.0001
+core done 154 s
+access  open
+level       
+L1         1
+L2        16
+L2x        8
+L3        12
+L4        78
+L4x       90
+totals {'open': 205}
+     scenario level  cases  never_med  always_med  shrink_med  shrink_cc_med  never_p90  always_p90  shrink_p90  shrink_cc_p90  shrink_fp90  shrink_cc_fp90  always_fmed  never_fmed  shrink_cc_fmed  seasonal_med
+         main    L1      1     0.0149      0.0110      0.0136         0.0138     0.0157      0.0255      0.0163         0.0165       0.0123          0.0138       0.0094      0.0121          0.0112           NaN
+         main    L2     16     0.0119      0.0144      0.0127         0.0127     0.0306      0.0665      0.0298         0.0328       0.0281          0.0308       0.0165      0.0103          0.0101        0.0145
+         main    L3     12     0.0196      0.0105      0.0167         0.0140     0.0377      0.0366      0.0435         0.0360       0.0425          0.0328       0.0100      0.0196          0.0133        0.0108
+         main    L4     78     0.0668      0.0195      0.0190         0.0188     0.4141      0.0793      0.1414         0.0858       0.1386          0.0813       0.0174      0.0736          0.0171        0.0233
+         open    L1      1     0.0149      0.0110      0.0136         0.0138     0.0157      0.0255      0.0163         0.0165       0.0123          0.0138       0.0094      0.0121          0.0112           NaN
+         open    L2     16     0.0119      0.0144      0.0127         0.0127     0.0306      0.0665      0.0298         0.0328       0.0281          0.0308       0.0165      0.0103          0.0101        0.0145
+         open    L3     12     0.0196      0.0105      0.0167         0.0140     0.0377      0.0366      0.0435         0.0360       0.0425          0.0328       0.0100      0.0196          0.0133        0.0108
+         open    L4     78     0.0668      0.0195      0.0190         0.0188     0.4141      0.0793      0.1414         0.0858       0.1386          0.0813       0.0174      0.0736          0.0171        0.0233
+       noflag    L1      1     0.0149      0.0110      0.0136         0.0138     0.0157      0.0255      0.0163         0.0165       0.0123          0.0138       0.0094      0.0121          0.0112           NaN
+       noflag    L2     12     0.0092      0.0127      0.0072         0.0072     0.0271      0.0462      0.0229         0.0277       0.0251          0.0276       0.0149      0.0082          0.0092        0.0135
+       noflag    L3     12     0.0196      0.0105      0.0167         0.0140     0.0377      0.0366      0.0435         0.0360       0.0425          0.0328       0.0100      0.0196          0.0133        0.0108
+       noflag    L4     44     0.0535      0.0147      0.0162         0.0149     0.1759      0.0448      0.0630         0.0481       0.0604          0.0454       0.0138      0.0562          0.0143        0.0154
+       chrono    L2      8     0.0130      0.0132      0.0104         0.0104     0.0364      0.0764      0.0342         0.0492       0.0351          0.0533       0.0168      0.0090          0.0129        0.0145
+open_siteLSTO    L1      1     0.0149      0.0110      0.0136         0.0138     0.0157      0.0255      0.0163         0.0165       0.0123          0.0138       0.0094      0.0121          0.0112           NaN
+open_siteLSTO    L2     16     0.0119      0.0144      0.0132         0.0132     0.0306      0.0665      0.0305         0.0327       0.0287          0.0305       0.0165      0.0103          0.0099        0.0145
+open_siteLSTO    L3     12     0.0196      0.0105      0.0167         0.0140     0.0377      0.0366      0.0435         0.0360       0.0425          0.0328       0.0100      0.0196          0.0133        0.0108
+open_siteLSTO    L4     78     0.0668      0.0195      0.0192         0.0192     0.4141      0.0793      0.1826         0.0809       0.1887          0.0766       0.0174      0.0736          0.0166        0.0233
+       subset  k   kind  cases   r50  share_win  accuracy  lo_site  hi_site  lo_unit  hi_unit
+         main  3 oracle    106 0.350      0.726     0.858      NaN      NaN      NaN      NaN
+         main  3   oper    106 0.092      0.726     0.708      NaN      NaN      NaN      NaN
+         main  7 oracle    106 0.379      0.764     0.887      NaN      NaN      NaN      NaN
+         main  7   oper    106 0.052      0.764     0.764      NaN      NaN      NaN      NaN
+         main 14 oracle    106 0.391      0.783     0.887    0.225    0.819    0.221    0.633
+         main 14   oper    106 0.041      0.783     0.783    0.000    1.231    0.000    1.533
+         main 30 oracle    106 0.481      0.792     0.887      NaN      NaN      NaN      NaN
+         main 30   oper    106 0.029      0.792     0.792      NaN      NaN      NaN      NaN
+         main 60 oracle    106 0.545      0.792     0.887      NaN      NaN      NaN      NaN
+         main 60   oper    106 0.020      0.792     0.792      NaN      NaN      NaN      NaN
+         open  3 oracle    106 0.350      0.726     0.858      NaN      NaN      NaN      NaN
+         open  3   oper    106 0.092      0.726     0.708      NaN      NaN      NaN      NaN
+         open  7 oracle    106 0.379      0.764     0.887      NaN      NaN      NaN      NaN
+         open  7   oper    106 0.052      0.764     0.764      NaN      NaN      NaN      NaN
+         open 14 oracle    106 0.391      0.783     0.887    0.219    0.797    0.226    0.631
+         open 14   oper    106 0.041      0.783     0.783    0.000    1.407    0.000    1.505
+         open 30 oracle    106 0.481      0.792     0.887      NaN      NaN      NaN      NaN
+         open 30   oper    106 0.029      0.792     0.792      NaN      NaN      NaN      NaN
+         open 60 oracle    106 0.545      0.792     0.887      NaN      NaN      NaN      NaN
+         open 60   oper    106 0.020      0.792     0.792      NaN      NaN      NaN      NaN
+       noflag  3 oracle     68 0.317      0.735     0.853      NaN      NaN      NaN      NaN
+       noflag  3   oper     68 0.006      0.735     0.735      NaN      NaN      NaN      NaN
+       noflag  7 oracle     68 0.309      0.779     0.853      NaN      NaN      NaN      NaN
+       noflag  7   oper     68 0.000      0.779     0.779      NaN      NaN      NaN      NaN
+       noflag 14 oracle     68 0.324      0.809     0.882    0.000    0.984    0.100    0.608
+       noflag 14   oper     68 0.000      0.809     0.809    0.000    0.616    0.000    1.113
+       noflag 30 oracle     68 0.440      0.809     0.882      NaN      NaN      NaN      NaN
+       noflag 30   oper     68 0.000      0.809     0.809      NaN      NaN      NaN      NaN
+       noflag 60 oracle     68 0.462      0.809     0.853      NaN      NaN      NaN      NaN
+       noflag 60   oper     68 0.000      0.809     0.809      NaN      NaN      NaN      NaN
+open_siteLSTO 14 oracle    106 0.391      0.783     0.887      NaN      NaN      NaN      NaN
+open_siteLSTO 14   oper    106 0.007      0.783     0.783      NaN      NaN      NaN      NaN
+Empty DataFrame
+Columns: []
+Index: []
+Empty DataFrame
+Columns: [level, k, variant, pred, obs, brier, brier_ref, bss]
+Index: []
+scenario level  k   mean_X  msq_le   vpost   var_X   var_B  two_cov    corr
+    open    L2  3 -0.00014 0.00034 0.00027 0.00034 0.00000  0.00000 0.30217
+    open    L2  7 -0.00035 0.00037 0.00024 0.00035 0.00000  0.00002 0.46518
+    open    L2 14 -0.00090 0.00042 0.00021 0.00038 0.00000  0.00004 0.55979
+    open    L2 30 -0.00081 0.00046 0.00018 0.00037 0.00001  0.00008 0.62444
+    open    L2 60 -0.00102 0.00058 0.00016 0.00036 0.00004  0.00017 0.64769
+    open    L3  3 -0.00495 0.00123 0.00028 0.00120 0.00000  0.00001 0.52221
+    open    L3  7 -0.00518 0.00096 0.00022 0.00092 0.00000  0.00001 0.49924
+    open    L3 14 -0.00544 0.00077 0.00016 0.00073 0.00000  0.00002 0.50195
+    open    L3 30 -0.00510 0.00069 0.00012 0.00063 0.00000  0.00003 0.49372
+    open    L3 60 -0.00539 0.00064 0.00009 0.00055 0.00001  0.00005 0.48234
+    open    L4  3 -0.01719 0.01283 0.00365 0.01251 0.00000  0.00003 0.49243
+    open    L4  7 -0.01747 0.00929 0.00227 0.00893 0.00000  0.00005 0.52828
+    open    L4 14 -0.01859 0.00820 0.00183 0.00776 0.00000  0.00009 0.53568
+    open    L4 30 -0.01879 0.00715 0.00122 0.00661 0.00000  0.00018 0.53558
+    open    L4 60 -0.01706 0.00625 0.00090 0.00562 0.00002  0.00032 0.54802
+site_left_out         members  cases    r50  L2_never  L2_always  L2_shrink  L2_shrink_cc  L3_never  L3_always  L3_shrink  L3_shrink_cc  L4_never  L4_always  L4_shrink  L4_shrink_cc
+    site_1239            1239     86 0.3568    0.0106     0.0132     0.0085        0.0085    0.0196     0.0105     0.0167         0.014    0.1011     0.0164     0.0174        0.0174
+    site_1277       1277,1278     86 0.3714    0.0106     0.0132     0.0097        0.0097    0.0196     0.0105     0.0167         0.014    0.0439     0.0157     0.0184        0.0154
+    site_1403            1403     88 0.3817    0.0119     0.0144     0.0127        0.0127    0.0213     0.0107        NaN           NaN    0.0750     0.0207     0.0202        0.0202
+    site_1422            1422     86 0.3912    0.0106     0.0159     0.0092        0.0092    0.0255     0.0088        NaN           NaN    0.0750     0.0198     0.0200        0.0197
+    site_1423            1423     88 0.3687    0.0119     0.0144     0.0127        0.0127    0.0250     0.0099        NaN           NaN    0.0750     0.0202     0.0203        0.0198
+    site_1429            1429     86 0.4510    0.0133     0.0170     0.0150        0.0151    0.0143     0.0142        NaN           NaN    0.0570     0.0202     0.0203        0.0199
+       site_4 4,10,33,50,1289     38 0.4777    0.0187     0.0220     0.0146        0.0146    0.0196     0.0105     0.0167         0.014    0.3044     0.0304     0.0625        0.0264
+     qc subset      level  cases  never_med  never_p90  always_med  always_p90  shrink_med  shrink_p90  shrink_cc_med  shrink_cc_p90
+minimal    all         L2     16     0.0266     0.0529      0.0457      0.1645      0.0294      0.0571         0.0294         0.0597
+minimal    all         L3     12     0.0279     0.0694      0.0187      0.0733      0.0132      0.0665         0.0132         0.0675
+minimal    all         L4     78     0.0744     0.4291      0.0356      0.1495      0.0442      0.2744         0.0413         0.2540
+minimal    all r50_oracle    106     0.2872        NaN         NaN         NaN         NaN         NaN            NaN            NaN
+minimal   open         L2     16     0.0266     0.0529      0.0457      0.1645      0.0294      0.0571         0.0294         0.0597
+minimal   open         L3     12     0.0279     0.0694      0.0187      0.0733      0.0132      0.0665         0.0132         0.0675
+minimal   open         L4     78     0.0744     0.4291      0.0356      0.1495      0.0442      0.2744         0.0413         0.2540
+minimal   open r50_oracle    106     0.2872        NaN         NaN         NaN         NaN         NaN            NaN            NaN
+   base    all         L2     16     0.0119     0.0306      0.0144      0.0665      0.0127      0.0298         0.0127         0.0328
+   base    all         L3     12     0.0196     0.0377      0.0105      0.0366      0.0167      0.0435         0.0140         0.0360
+   base    all         L4     78     0.0668     0.4141      0.0195      0.0793      0.0190      0.1414         0.0188         0.0858
+   base    all r50_oracle    106     0.3915        NaN         NaN         NaN         NaN         NaN            NaN            NaN
+   base   open         L2     16     0.0119     0.0306      0.0144      0.0665      0.0127      0.0298         0.0127         0.0328
+   base   open         L3     12     0.0196     0.0377      0.0105      0.0366      0.0167      0.0435         0.0140         0.0360
+   base   open         L4     78     0.0668     0.4141      0.0195      0.0793      0.0190      0.1414         0.0188         0.0858
+   base   open r50_oracle    106     0.3915        NaN         NaN         NaN         NaN         NaN            NaN            NaN
+ strict    all         L2     16     0.0104     0.0268      0.0145      0.0526      0.0085      0.0248         0.0085         0.0282
+ strict    all         L3     12     0.0184     0.0378      0.0095      0.0339      0.0145      0.0376         0.0115         0.0334
+ strict    all         L4     78     0.0568     0.3810      0.0179      0.0647      0.0179      0.0857         0.0179         0.0678
+ strict    all r50_oracle    106     0.5876        NaN         NaN         NaN         NaN         NaN            NaN            NaN
+ strict   open         L2     16     0.0104     0.0268      0.0145      0.0526      0.0085      0.0248         0.0085         0.0282
+ strict   open         L3     12     0.0184     0.0378      0.0095      0.0339      0.0145      0.0376         0.0115         0.0334
+ strict   open         L4     78     0.0568     0.3810      0.0179      0.0647      0.0179      0.0857         0.0179         0.0678
+ strict   open r50_oracle    106     0.5876        NaN         NaN         NaN         NaN         NaN            NaN            NaN
+level  k  cases  never_med  always_med  shrink_med  shrink_cc_med  seasonal_med  shrink_cc_p90  always_p90
+  L2x  3      8     0.0152      0.0350      0.0166         0.0168        0.0325         0.0365      0.1018
+  L2x  7      8     0.0153      0.0280      0.0156         0.0157        0.0269         0.0363      0.0886
+  L2x 14      8     0.0155      0.0254      0.0131         0.0131        0.0226         0.0373      0.0884
+  L2x 30      8     0.0156      0.0218      0.0103         0.0103        0.0202         0.0365      0.0763
+  L2x 60      8     0.0153      0.0183      0.0144         0.0144        0.0187         0.0387      0.0637
+  L4x  3     90     0.2017      0.0447      0.0472         0.0473        0.0516         0.1418      0.1479
+  L4x  7     90     0.2018      0.0413      0.0441         0.0441        0.0493         0.1324      0.1389
+  L4x 14     90     0.2019      0.0400      0.0419         0.0419        0.0473         0.1310      0.1371
+  L4x 30     90     0.2021      0.0386      0.0384         0.0384        0.0471         0.1274      0.1321
+  L4x 60     90     0.2020      0.0358      0.0359         0.0359        0.0458         0.1195      0.1217
+level  k  cases  targets  target_sites  share_win  frozen_r50_open  frozen_rule_accuracy  never_lo_site  never_hi_site  never_lo_unit  never_hi_unit  always_lo_site  always_hi_site  always_lo_unit  always_hi_unit  shrink_lo_site  shrink_hi_site  shrink_lo_unit  shrink_hi_unit  shrink_cc_lo_site  shrink_cc_hi_site  shrink_cc_lo_unit  shrink_cc_hi_unit
+  L2x  3      8        4             3     0.2500           0.3503                1.0000            NaN            NaN            NaN            NaN             NaN             NaN             NaN             NaN             NaN             NaN             NaN             NaN                NaN                NaN                NaN                NaN
+  L2x  7      8        4             3     0.3750           0.3789                1.0000            NaN            NaN            NaN            NaN             NaN             NaN             NaN             NaN             NaN             NaN             NaN             NaN                NaN                NaN                NaN                NaN
+  L2x 14      8        4             3     0.3750           0.3915                0.8750         0.0062         0.0372         0.0062         0.0286          0.0173          0.0353          0.0175          0.0382          0.0061          0.0303          0.0061          0.0277             0.0061             0.0330             0.0061             0.0277
+  L2x 30      8        4             3     0.5000           0.4814                1.0000            NaN            NaN            NaN            NaN             NaN             NaN             NaN             NaN             NaN             NaN             NaN             NaN                NaN                NaN                NaN                NaN
+  L2x 60      8        4             3     0.5000           0.5455                1.0000            NaN            NaN            NaN            NaN             NaN             NaN             NaN             NaN             NaN             NaN             NaN             NaN                NaN                NaN                NaN                NaN
+  L4x  3     90        9             8     0.9000           0.3503                0.9556            NaN            NaN            NaN            NaN             NaN             NaN             NaN             NaN             NaN             NaN             NaN             NaN                NaN                NaN                NaN                NaN
+  L4x  7     90        9             8     0.9000           0.3789                0.9444            NaN            NaN            NaN            NaN             NaN             NaN             NaN             NaN             NaN             NaN             NaN             NaN                NaN                NaN                NaN                NaN
+  L4x 14     90        9             8     0.9111           0.3915                0.9556         0.1236         0.2661         0.1231         0.2575          0.0289          0.0606          0.0281          0.0588          0.0304          0.0598          0.0291          0.0579             0.0299             0.0606             0.0293             0.0575
+  L4x 30     90        9             8     0.9111           0.4814                0.9444            NaN            NaN            NaN            NaN             NaN             NaN             NaN             NaN             NaN             NaN             NaN             NaN                NaN                NaN                NaN                NaN
+  L4x 60     90        9             8     0.9000           0.5455                0.9222            NaN            NaN            NaN            NaN             NaN             NaN             NaN             NaN             NaN             NaN             NaN             NaN                NaN                NaN                NaN                NaN
+ unit      site  tmod_share  days_year_A  days_year_B  L2x_used
+    2    site_2    0.997808          347          207      True
+   33    site_4    1.000000          351          321      True
+   36   site_36    0.000000            0            0     False
+ 1229 site_1229    1.000000          362          362      True
+ 1230 site_1230    0.000000            0            0     False
+ 1231 site_1231    0.000000            0            0     False
+ 1277 site_1277    1.000000          314          150     False
+ 1419 site_1419    0.000000            0            0     False
+    3    site_2    1.000000          355          222      True
+ unit      site      first       last  valid_hours  daylight_hours  coverage  valid_days
+    2    site_2 2012-01-02 2013-09-04         5019            7016     0.715         558
+   33    site_4 2016-01-01 2017-12-31         6523            8149     0.800         673
+   36   site_36 2014-01-01 2015-12-31         6791            8142     0.834         700
+ 1229 site_1229 2002-01-01 2003-12-31         7421            8206     0.904         724
+ 1230 site_1230 2003-01-01 2004-12-29         4604            8146     0.565         619
+ 1231 site_1231 2003-01-01 2004-12-31         5896            8214     0.718         667
+ 1277 site_1277 2018-08-04 2019-12-31         4382            5646     0.776         464
+ 1419 site_1419 2016-01-01 2017-03-29         4195            4959     0.846         435
+    3    site_2 2012-01-02 2013-08-16         5678            6788     0.836         577
+scenario  eps_pct variant            bin  cases  windows  weight  pred   obs
+    main        3   plain (-0.001, 0.01]     22    12126  22.000 0.001 0.325
+    main        3   plain   (0.01, 0.05]     25    12885  25.000 0.031 0.304
+    main        3   plain    (0.05, 0.1]      4     1304   4.000 0.072 0.082
+    main        3   plain     (0.1, 0.2]     11     5777  11.000 0.161 0.227
+    main        3   plain     (0.2, 0.4]      8     4619   8.000 0.302 0.294
+    main        3   plain     (0.4, 1.0]     36    20700  36.000 0.599 0.474
+    main        3      cc (-0.001, 0.01]     22    11671  21.214 0.001 0.263
+    main        3      cc   (0.01, 0.05]     26    13155  25.132 0.031 0.294
+    main        3      cc    (0.05, 0.1]      5     1370   4.289 0.071 0.181
+    main        3      cc     (0.1, 0.2]     13     5792  11.045 0.165 0.227
+    main        3      cc     (0.2, 0.4]     10     4651   8.102 0.304 0.309
+    main        3      cc     (0.4, 1.0]     38    20772  36.217 0.626 0.355
+    main        3 cc_post (-0.001, 0.01]     22    10763  19.539 0.001 0.270
+    main        3 cc_post   (0.01, 0.05]     28    12075  23.447 0.031 0.273
+    main        3 cc_post    (0.05, 0.1]     10     1963   4.883 0.069 0.237
+    main        3 cc_post     (0.1, 0.2]     15     5220  10.188 0.163 0.172
+    main        3 cc_post     (0.2, 0.4]     12     3990   7.083 0.300 0.226
+    main        3 cc_post     (0.4, 1.0]     49    23400  40.859 0.726 0.378
+    main        3   cc_VH   (0.01, 0.05]      3     1935   2.942 0.033 0.725
+    main        3   cc_VH    (0.05, 0.1]      4     2007   3.058 0.075 0.735
+    main        3   cc_VH     (0.1, 0.2]      4     2032   4.000 0.145 0.139
+    main        3   cc_VH     (0.2, 0.4]      8     3644   8.000 0.298 0.246
+    main        3   cc_VH     (0.4, 1.0]     88    47793  88.000 0.588 0.281
+    main        5   plain (-0.001, 0.01]     52    26625  52.000 0.001 0.127
+    main        5   plain   (0.01, 0.05]     11     5722  11.000 0.022 0.135
+    main        5   plain    (0.05, 0.1]      2     1077   2.000 0.073 0.340
+    main        5   plain     (0.1, 0.2]      6     3989   6.000 0.117 0.290
+    main        5   plain     (0.2, 0.4]     10     5847  10.000 0.271 0.203
+    main        5   plain     (0.4, 1.0]     25    14151  25.000 0.439 0.411
+    main        5      cc (-0.001, 0.01]     52    26506  51.635 0.001 0.133
+    main        5      cc   (0.01, 0.05]     14     5749  11.088 0.024 0.142
+    main        5      cc    (0.05, 0.1]      2      421   1.060 0.055 0.056
+    main        5      cc     (0.1, 0.2]      6     3963   6.000 0.105 0.244
+    main        5      cc     (0.2, 0.4]     12     5541   9.658 0.271 0.207
+    main        5      cc     (0.4, 1.0]     27    15231  26.559 0.476 0.188
+    main        5 cc_post (-0.001, 0.01]     52    25791  50.091 0.001 0.128
+    main        5 cc_post   (0.01, 0.05]     16     5120  10.134 0.024 0.070
+    main        5 cc_post    (0.05, 0.1]      5      442   1.101 0.056 0.031
+    main        5 cc_post     (0.1, 0.2]     10     3365   5.210 0.107 0.163
+    main        5 cc_post     (0.2, 0.4]     17     5763  10.035 0.270 0.220
+    main        5 cc_post     (0.4, 1.0]     41    16930  29.429 0.653 0.230
+    main        5   cc_VH (-0.001, 0.01]      8     4244   6.912 0.002 0.492
+    main        5   cc_VH   (0.01, 0.05]      6     2661   5.088 0.029 0.172
+    main        5   cc_VH    (0.05, 0.1]      2      980   2.000 0.060 0.000
+    main        5   cc_VH     (0.1, 0.2]      6     2256   5.942 0.145 0.124
+    main        5   cc_VH     (0.2, 0.4]     53    27488  51.340 0.291 0.122
+    main        5   cc_VH     (0.4, 1.0]     36    19782  34.718 0.507 0.164
+    open        3   plain (-0.001, 0.01]     22    12126  22.000 0.001 0.325
+    open        3   plain   (0.01, 0.05]     25    12885  25.000 0.031 0.304
+    open        3   plain    (0.05, 0.1]      4     1304   4.000 0.072 0.082
+    open        3   plain     (0.1, 0.2]     11     5777  11.000 0.161 0.227
+    open        3   plain     (0.2, 0.4]      8     4619   8.000 0.302 0.294
+    open        3   plain     (0.4, 1.0]     36    20700  36.000 0.599 0.474
+    open        3      cc (-0.001, 0.01]     22    11671  21.214 0.001 0.263
+    open        3      cc   (0.01, 0.05]     26    13155  25.132 0.031 0.294
+    open        3      cc    (0.05, 0.1]      5     1370   4.289 0.071 0.181
+    open        3      cc     (0.1, 0.2]     13     5792  11.045 0.165 0.227
+    open        3      cc     (0.2, 0.4]     10     4651   8.102 0.304 0.309
+    open        3      cc     (0.4, 1.0]     38    20772  36.217 0.626 0.355
+    open        3 cc_post (-0.001, 0.01]     22    10763  19.539 0.001 0.270
+    open        3 cc_post   (0.01, 0.05]     28    12075  23.447 0.031 0.273
+    open        3 cc_post    (0.05, 0.1]     10     1963   4.883 0.069 0.237
+    open        3 cc_post     (0.1, 0.2]     15     5220  10.188 0.163 0.172
+    open        3 cc_post     (0.2, 0.4]     12     3990   7.083 0.300 0.226
+    open        3 cc_post     (0.4, 1.0]     49    23400  40.859 0.726 0.378
+    open        3   cc_VH   (0.01, 0.05]      3     1935   2.942 0.033 0.725
+    open        3   cc_VH    (0.05, 0.1]      4     2007   3.058 0.075 0.735
+    open        3   cc_VH     (0.1, 0.2]      4     2032   4.000 0.145 0.139
+    open        3   cc_VH     (0.2, 0.4]      8     3644   8.000 0.298 0.246
+    open        3   cc_VH     (0.4, 1.0]     88    47793  88.000 0.588 0.281
+    open        5   plain (-0.001, 0.01]     52    26625  52.000 0.001 0.127
+    open        5   plain   (0.01, 0.05]     11     5722  11.000 0.022 0.135
+    open        5   plain    (0.05, 0.1]      2     1077   2.000 0.073 0.340
+    open        5   plain     (0.1, 0.2]      6     3989   6.000 0.117 0.290
+    open        5   plain     (0.2, 0.4]     10     5847  10.000 0.271 0.203
+    open        5   plain     (0.4, 1.0]     25    14151  25.000 0.439 0.411
+    open        5      cc (-0.001, 0.01]     52    26506  51.635 0.001 0.133
+    open        5      cc   (0.01, 0.05]     14     5749  11.088 0.024 0.142
+    open        5      cc    (0.05, 0.1]      2      421   1.060 0.055 0.056
+    open        5      cc     (0.1, 0.2]      6     3963   6.000 0.105 0.244
+    open        5      cc     (0.2, 0.4]     12     5541   9.658 0.271 0.207
+    open        5      cc     (0.4, 1.0]     27    15231  26.559 0.476 0.188
+    open        5 cc_post (-0.001, 0.01]     52    25791  50.091 0.001 0.128
+    open        5 cc_post   (0.01, 0.05]     16     5120  10.134 0.024 0.070
+    open        5 cc_post    (0.05, 0.1]      5      442   1.101 0.056 0.031
+    open        5 cc_post     (0.1, 0.2]     10     3365   5.210 0.107 0.163
+    open        5 cc_post     (0.2, 0.4]     17     5763  10.035 0.270 0.220
+    open        5 cc_post     (0.4, 1.0]     41    16930  29.429 0.653 0.230
+    open        5   cc_VH (-0.001, 0.01]      8     4244   6.912 0.002 0.492
+    open        5   cc_VH   (0.01, 0.05]      6     2661   5.088 0.029 0.172
+    open        5   cc_VH    (0.05, 0.1]      2      980   2.000 0.060 0.000
+    open        5   cc_VH     (0.1, 0.2]      6     2256   5.942 0.145 0.124
+    open        5   cc_VH     (0.2, 0.4]     53    27488  51.340 0.291 0.122
+    open        5   cc_VH     (0.4, 1.0]     36    19782  34.718 0.507 0.164
+done 155 s
+=== p09_r2.py: exit 0, 158 s
+
+=== p11_paired_tail.py
+ECGB: open-only mode (no restricted data); outputs in <release>\work_open
+L2 3 done
+L2 14 done
+L2 60 done
+L3 3 done
+L3 14 done
+L3 60 done
+L4 3 done
+L4 14 done
+L4 60 done
+level  k  cases  sites         a      b  p90_a  p90_b   diff     lo    hi  share_boot_a_lower
+   L2  3     16      5    always  never   8.75   3.17   5.58   2.81  9.82                0.00
+   L2  3     16      5 shrink_cc  never   3.29   3.17   0.11  -0.68  0.62                0.60
+   L2  3     16      5 shrink_cc always   3.29   8.75  -5.46  -9.48 -3.02                1.00
+   L2  3     16      5 shrink_cc shrink   3.29   2.93   0.35   0.03  0.45                0.00
+   L2 14     16      5    always  never   6.65   3.06   3.59   1.63  7.27                0.00
+   L2 14     16      5 shrink_cc  never   3.28   3.06   0.22  -0.32  0.62                0.19
+   L2 14     16      5 shrink_cc always   3.28   6.65  -3.36  -7.03 -1.67                1.00
+   L2 14     16      5 shrink_cc shrink   3.28   2.98   0.31   0.08  0.87                0.00
+   L2 60     16      5    always  never   5.88   3.16   2.72   0.70  5.15                0.01
+   L2 60     16      5 shrink_cc  never   4.19   3.16   1.03  -0.09  1.56                0.04
+   L2 60     16      5 shrink_cc always   4.19   5.88  -1.69  -4.30 -0.50                1.00
+   L2 60     16      5 shrink_cc shrink   4.19   3.88   0.31   0.04  0.61                0.00
+   L3  3     12      4    always  never   4.06   3.72   0.34  -1.15  3.18                0.39
+   L3  3     12      4 shrink_cc  never   4.11   3.72   0.39  -0.75  2.63                0.36
+   L3  3     12      4 shrink_cc always   4.11   4.06   0.05  -1.08  1.56                0.71
+   L3  3     12      4 shrink_cc shrink   4.11   4.41  -0.30  -2.26  0.62                0.44
+   L3 14     12      4    always  never   3.66   3.77  -0.11  -1.74  2.60                0.69
+   L3 14     12      4 shrink_cc  never   3.60   3.77  -0.16  -1.45  2.17                0.64
+   L3 14     12      4 shrink_cc always   3.60   3.66  -0.06  -0.51  2.08                0.81
+   L3 14     12      4 shrink_cc shrink   3.60   4.35  -0.74  -2.66  0.43                0.43
+   L3 60     12      4    always  never   3.37   3.98  -0.61  -2.02  2.23                0.68
+   L3 60     12      4 shrink_cc  never   3.01   3.98  -0.97  -1.53  2.07                0.68
+   L3 60     12      4 shrink_cc always   3.01   3.37  -0.36  -0.36  0.66                0.79
+   L3 60     12      4 shrink_cc shrink   3.01   4.30  -1.29  -2.75  0.31                0.58
+   L4  3     78      7    always  never   9.27  41.48 -32.21 -35.20  3.49                0.94
+   L4  3     78      7 shrink_cc  never  11.51  41.48 -29.98 -31.82  3.10                0.95
+   L4  3     78      7 shrink_cc always  11.51   9.27   2.23  -0.71 12.43                0.32
+   L4  3     78      7 shrink_cc shrink  11.51  17.25  -5.74  -6.94  1.02                0.61
+   L4 14     78      7    always  never   7.93  41.41 -33.48 -36.66  1.62                0.97
+   L4 14     78      7 shrink_cc  never   8.58  41.41 -32.82 -35.30  1.57                0.97
+   L4 14     78      7 shrink_cc always   8.58   7.93   0.65  -0.22  6.45                0.32
+   L4 14     78      7 shrink_cc shrink   8.58  14.14  -5.55  -6.47  0.11                0.65
+   L4 60     78      7    always  never   7.05  41.62 -34.57 -37.18  0.30                0.97
+   L4 60     78      7 shrink_cc  never   7.10  41.62 -34.51 -37.08  0.29                0.97
+   L4 60     78      7 shrink_cc always   7.10   7.05   0.05  -0.06  0.71                0.33
+   L4 60     78      7 shrink_cc shrink   7.10  12.24  -5.14  -6.15  0.00                0.69
+=== p11_paired_tail.py: exit 0, 11 s
+
+=== check_leakage.py
+ECGB: open-only mode (no restricted data); outputs in <release>\work_open
+                                                            check  items  failures  passed                              detail
+LSTO priors L2-L4 (open pool, own case and shared units excluded)    106         0    True                  max |diff| 9.8e-17
+                                           L2r prior from open L2      0         0    True       level absent (open-only mode)
+                                            L5 prior from open L4      0         0    True       level absent (open-only mode)
+                             L2x prior frozen = all open L2 cases      8         0    True                  max |diff| 1.0e-16
+                             L4x prior frozen = all open L4 cases     90         0    True                  max |diff| 9.0e-17
+              L3: sigma_k^2 identical for all targets of a source     20         0    True                  max spread 0.0e+00
+              L4: sigma_k^2 identical for all targets of a source     50         0    True                  max spread 0.0e+00
+                            boundary fit on open L2-L4 cases only    106         0    True fit cases 106, open L2-L4 cases 106
+=== check_leakage.py: exit 0, 2 s
+
+=== check_bootstrap_weights.py
+ECGB: open-only mode (no restricted data); outputs in <release>\work_open
+      design  cases  same_site_cases  resamples  max_abs_diff  passed
+     core L2     16               16        500           0.0    True
+     core L3     12                0        500           0.0    True
+     core L4     78               12        500           0.0    True
+external L4x     90                5        500           0.0    True
+external L2x      8                8        500           0.0    True
+synthetic designs: 200, all identical: True
+=== check_bootstrap_weights.py: exit 0, 4 s
+
+=== check_open_reproduction.py --pub <release>\results --cmp <release>\tables_open --strict-intervals
+tables compared: 24; rows matched: 2200/2200
+point-estimate columns: 381, identical: 381; largest difference 0.00e+00
+interval columns: 70, largest difference 0.0000 (abs), 0.00 of the interval width; median 0.00
+=== check_open_reproduction.py: exit 0, 2 s
+
+ALL STEPS PASSED

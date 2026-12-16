@@ -1,0 +1,476 @@
+table,column,kind,n,max_abs,max_rel_width,ok
+r2_core_table2.csv,(rows),row match,6,0.0,,True
+r2_core_table2.csv,cases,point,6,0.0,,True
+r2_core_table2.csv,targets,point,6,0.0,,True
+r2_core_table2.csv,median_abs_e0,point,6,0.0,,True
+r2_core_table2.csv,q25,point,6,0.0,,True
+r2_core_table2.csv,q75,point,6,0.0,,True
+r2_core_table2.csv,max_abs_e0,point,6,0.0,,True
+r2_core_table2.csv,median_abs_scale,point,6,0.0,,True
+r2_core_table2.csv,median_seasonal_sd,point,6,0.0,,True
+r2_core_table2.csv,median_tm_rmse,point,6,0.0,,True
+r2_core_table3.csv,(rows),row match,30,0.0,,True
+r2_core_table3.csv,cases,point,30,0.0,,True
+r2_core_table3.csv,conflict_share,point,30,0.0,,True
+r2_core_table3.csv,never_med,point,30,0.0,,True
+r2_core_table3.csv,never_p90,point,30,0.0,,True
+r2_core_table3.csv,never_fmed,point,30,0.0,,True
+r2_core_table3.csv,never_fp90,point,30,0.0,,True
+r2_core_table3.csv,always_med,point,30,0.0,,True
+r2_core_table3.csv,always_p90,point,30,0.0,,True
+r2_core_table3.csv,always_fmed,point,30,0.0,,True
+r2_core_table3.csv,always_fp90,point,30,0.0,,True
+r2_core_table3.csv,threshold_med,point,30,0.0,,True
+r2_core_table3.csv,threshold_p90,point,30,0.0,,True
+r2_core_table3.csv,threshold_fmed,point,30,0.0,,True
+r2_core_table3.csv,threshold_fp90,point,30,0.0,,True
+r2_core_table3.csv,shrink_med,point,30,0.0,,True
+r2_core_table3.csv,shrink_p90,point,30,0.0,,True
+r2_core_table3.csv,shrink_fmed,point,30,0.0,,True
+r2_core_table3.csv,shrink_fp90,point,30,0.0,,True
+r2_core_table3.csv,prior_med,point,30,0.0,,True
+r2_core_table3.csv,prior_p90,point,30,0.0,,True
+r2_core_table3.csv,prior_fmed,point,30,0.0,,True
+r2_core_table3.csv,prior_fp90,point,30,0.0,,True
+r2_core_table3.csv,seasonal_med,point,30,0.0,,True
+r2_core_table3.csv,seasonal_p90,point,30,0.0,,True
+r2_core_table3.csv,seasonal_fmed,point,30,0.0,,True
+r2_core_table3.csv,seasonal_fp90,point,30,0.0,,True
+r2_core_table3.csv,shrink_cc_med,point,30,0.0,,True
+r2_core_table3.csv,shrink_cc_p90,point,30,0.0,,True
+r2_core_table3.csv,shrink_cc_fmed,point,30,0.0,,True
+r2_core_table3.csv,shrink_cc_fp90,point,30,0.0,,True
+r2_core_table3.csv,thr067_med,point,30,0.0,,True
+r2_core_table3.csv,thr067_p90,point,30,0.0,,True
+r2_core_table3.csv,thr067_fmed,point,30,0.0,,True
+r2_core_table3.csv,thr067_fp90,point,30,0.0,,True
+r2_core_table3.csv,thr1_med,point,30,0.0,,True
+r2_core_table3.csv,thr1_p90,point,30,0.0,,True
+r2_core_table3.csv,thr1_fmed,point,30,0.0,,True
+r2_core_table3.csv,thr1_fp90,point,30,0.0,,True
+r2_core_table3.csv,never_nmed,point,30,0.0,,True
+r2_core_table3.csv,always_nmed,point,30,0.0,,True
+r2_core_table3.csv,threshold_nmed,point,30,0.0,,True
+r2_core_table3.csv,shrink_nmed,point,30,0.0,,True
+r2_core_table3.csv,prior_nmed,point,30,0.0,,True
+r2_core_table3.csv,seasonal_nmed,point,30,0.0,,True
+r2_core_table3.csv,shrink_cc_nmed,point,30,0.0,,True
+r2_core_table3.csv,thr067_nmed,point,30,0.0,,True
+r2_core_table3.csv,thr1_nmed,point,30,0.0,,True
+r2_core_table3.csv,median_w,point,30,0.0,,True
+r2_core_table3.csv,never_lo,interval (Monte Carlo),30,0.00601637702168778,0.08306651952925209,True
+r2_core_table3.csv,never_hi,interval (Monte Carlo),30,0.014302361639096317,0.16388359545178355,True
+r2_core_table3.csv,always_lo,interval (Monte Carlo),30,0.0004946538491261004,0.10343867420100769,True
+r2_core_table3.csv,always_hi,interval (Monte Carlo),30,0.00012063389201549812,0.025226145264685133,True
+r2_core_table3.csv,threshold_lo,interval (Monte Carlo),30,0.0007283095911193999,0.02081233035571428,True
+r2_core_table3.csv,threshold_hi,interval (Monte Carlo),30,0.00025001068581900765,0.011588365376068327,True
+r2_core_table3.csv,shrink_lo,interval (Monte Carlo),30,0.00019546179366279615,0.013005954773123265,True
+r2_core_table3.csv,shrink_hi,interval (Monte Carlo),30,0.002340811265779702,0.03151890279098664,True
+r2_core_table3.csv,prior_lo,interval (Monte Carlo),30,0.005987003611986286,0.08306651952925119,True
+r2_core_table3.csv,prior_hi,interval (Monte Carlo),30,0.014232534045744205,0.1638835954517831,True
+r2_core_table3.csv,seasonal_lo,interval (Monte Carlo),30,9.58464440106721e-09,1.5484960604499332e-07,True
+r2_core_table3.csv,seasonal_hi,interval (Monte Carlo),30,0.0003580729409512068,0.011593034545867317,True
+r2_core_table3.csv,shrink_cc_lo,interval (Monte Carlo),30,0.00019546179366279615,0.013005954773123265,True
+r2_core_table3.csv,shrink_cc_hi,interval (Monte Carlo),30,0.00047950000306090645,0.03151890279098664,True
+r2_core_table3.csv,thr067_lo,interval (Monte Carlo),30,0.0004946538491261004,0.03727698756206361,True
+r2_core_table3.csv,thr067_hi,interval (Monte Carlo),30,0.00012063389201549812,0.009090939250082893,True
+r2_core_table3.csv,thr1_lo,interval (Monte Carlo),30,0.0004946538491261004,0.03727698756206361,True
+r2_core_table3.csv,thr1_hi,interval (Monte Carlo),30,0.00012063389201549812,0.009090939250082893,True
+r2_core_table3_noflag.csv,(rows),row match,30,0.0,,True
+r2_core_table3_noflag.csv,cases,point,30,0.0,,True
+r2_core_table3_noflag.csv,conflict_share,point,30,0.0,,True
+r2_core_table3_noflag.csv,never_med,point,30,0.0,,True
+r2_core_table3_noflag.csv,never_p90,point,30,0.0,,True
+r2_core_table3_noflag.csv,never_fmed,point,30,0.0,,True
+r2_core_table3_noflag.csv,never_fp90,point,30,0.0,,True
+r2_core_table3_noflag.csv,always_med,point,30,0.0,,True
+r2_core_table3_noflag.csv,always_p90,point,30,0.0,,True
+r2_core_table3_noflag.csv,always_fmed,point,30,0.0,,True
+r2_core_table3_noflag.csv,always_fp90,point,30,0.0,,True
+r2_core_table3_noflag.csv,threshold_med,point,30,0.0,,True
+r2_core_table3_noflag.csv,threshold_p90,point,30,0.0,,True
+r2_core_table3_noflag.csv,threshold_fmed,point,30,0.0,,True
+r2_core_table3_noflag.csv,threshold_fp90,point,30,0.0,,True
+r2_core_table3_noflag.csv,shrink_med,point,30,0.0,,True
+r2_core_table3_noflag.csv,shrink_p90,point,30,0.0,,True
+r2_core_table3_noflag.csv,shrink_fmed,point,30,0.0,,True
+r2_core_table3_noflag.csv,shrink_fp90,point,30,0.0,,True
+r2_core_table3_noflag.csv,prior_med,point,30,0.0,,True
+r2_core_table3_noflag.csv,prior_p90,point,30,0.0,,True
+r2_core_table3_noflag.csv,prior_fmed,point,30,0.0,,True
+r2_core_table3_noflag.csv,prior_fp90,point,30,0.0,,True
+r2_core_table3_noflag.csv,seasonal_med,point,30,0.0,,True
+r2_core_table3_noflag.csv,seasonal_p90,point,30,0.0,,True
+r2_core_table3_noflag.csv,seasonal_fmed,point,30,0.0,,True
+r2_core_table3_noflag.csv,seasonal_fp90,point,30,0.0,,True
+r2_core_table3_noflag.csv,shrink_cc_med,point,30,0.0,,True
+r2_core_table3_noflag.csv,shrink_cc_p90,point,30,0.0,,True
+r2_core_table3_noflag.csv,shrink_cc_fmed,point,30,0.0,,True
+r2_core_table3_noflag.csv,shrink_cc_fp90,point,30,0.0,,True
+r2_core_table3_noflag.csv,thr067_med,point,30,0.0,,True
+r2_core_table3_noflag.csv,thr067_p90,point,30,0.0,,True
+r2_core_table3_noflag.csv,thr067_fmed,point,30,0.0,,True
+r2_core_table3_noflag.csv,thr067_fp90,point,30,0.0,,True
+r2_core_table3_noflag.csv,thr1_med,point,30,0.0,,True
+r2_core_table3_noflag.csv,thr1_p90,point,30,0.0,,True
+r2_core_table3_noflag.csv,thr1_fmed,point,30,0.0,,True
+r2_core_table3_noflag.csv,thr1_fp90,point,30,0.0,,True
+r2_core_table3_noflag.csv,never_nmed,point,30,0.0,,True
+r2_core_table3_noflag.csv,always_nmed,point,30,0.0,,True
+r2_core_table3_noflag.csv,threshold_nmed,point,30,0.0,,True
+r2_core_table3_noflag.csv,shrink_nmed,point,30,0.0,,True
+r2_core_table3_noflag.csv,prior_nmed,point,30,0.0,,True
+r2_core_table3_noflag.csv,seasonal_nmed,point,30,0.0,,True
+r2_core_table3_noflag.csv,shrink_cc_nmed,point,30,0.0,,True
+r2_core_table3_noflag.csv,thr067_nmed,point,30,0.0,,True
+r2_core_table3_noflag.csv,thr1_nmed,point,30,0.0,,True
+r2_core_table3_noflag.csv,median_w,point,30,0.0,,True
+r2_core_table3_noflag.csv,never_lo,interval (Monte Carlo),30,0.0,,True
+r2_core_table3_noflag.csv,never_hi,interval (Monte Carlo),30,0.0,,True
+r2_core_table3_noflag.csv,always_lo,interval (Monte Carlo),30,0.0,,True
+r2_core_table3_noflag.csv,always_hi,interval (Monte Carlo),30,0.0,,True
+r2_core_table3_noflag.csv,threshold_lo,interval (Monte Carlo),30,0.0,,True
+r2_core_table3_noflag.csv,threshold_hi,interval (Monte Carlo),30,0.0,,True
+r2_core_table3_noflag.csv,shrink_lo,interval (Monte Carlo),30,0.0,,True
+r2_core_table3_noflag.csv,shrink_hi,interval (Monte Carlo),30,0.0,,True
+r2_core_table3_noflag.csv,prior_lo,interval (Monte Carlo),30,0.0,,True
+r2_core_table3_noflag.csv,prior_hi,interval (Monte Carlo),30,0.0,,True
+r2_core_table3_noflag.csv,seasonal_lo,interval (Monte Carlo),30,0.0,,True
+r2_core_table3_noflag.csv,seasonal_hi,interval (Monte Carlo),30,0.0,,True
+r2_core_table3_noflag.csv,shrink_cc_lo,interval (Monte Carlo),30,0.0,,True
+r2_core_table3_noflag.csv,shrink_cc_hi,interval (Monte Carlo),30,0.0,,True
+r2_core_table3_noflag.csv,thr067_lo,interval (Monte Carlo),30,0.0,,True
+r2_core_table3_noflag.csv,thr067_hi,interval (Monte Carlo),30,0.0,,True
+r2_core_table3_noflag.csv,thr1_lo,interval (Monte Carlo),30,0.0,,True
+r2_core_table3_noflag.csv,thr1_hi,interval (Monte Carlo),30,0.0,,True
+r2_core_risk.csv,(rows),row match,1000,0.0,,True
+r2_core_risk.csv,cases,point,1000,0.0,,True
+r2_core_risk.csv,windows,point,1000,0.0,,True
+r2_core_risk.csv,pred,point,1000,0.0,,True
+r2_core_risk.csv,obs,point,1000,0.0,,True
+r2_core_risk.csv,brier,point,1000,0.0,,True
+r2_core_risk.csv,brier_ref,point,1000,0.0,,True
+r2_core_risk.csv,bias_pp,point,1000,0.0,,True
+r2_core_risk.csv,bss,point,1000,0.0,,True
+r2_core_variance_decomposition.csv,(rows),row match,25,0.0,,True
+r2_core_variance_decomposition.csv,mean_X,point,25,0.0,,True
+r2_core_variance_decomposition.csv,mean_B,point,25,0.0,,True
+r2_core_variance_decomposition.csv,mean_le,point,25,0.0,,True
+r2_core_variance_decomposition.csv,var_le,point,25,0.0,,True
+r2_core_variance_decomposition.csv,msq_le,point,25,0.0,,True
+r2_core_variance_decomposition.csv,vpost,point,25,0.0,,True
+r2_core_variance_decomposition.csv,var_X,point,25,0.0,,True
+r2_core_variance_decomposition.csv,var_B,point,25,0.0,,True
+r2_core_variance_decomposition.csv,two_cov,point,25,0.0,,True
+r2_core_variance_decomposition.csv,corr,point,25,0.0,,True
+r2_boundary.csv,(rows),row match,32,0.0,,True
+r2_boundary.csv,cases,point,32,0.0,,True
+r2_boundary.csv,r50,point,32,0.0,,True
+r2_boundary.csv,share_win,point,32,0.0,,True
+r2_boundary.csv,accuracy,point,32,0.0,,True
+r2_boundary.csv,lo_site,interval (Monte Carlo),32,0.0181286929174459,0.029692352363020313,True
+r2_boundary.csv,hi_site,interval (Monte Carlo),32,0.14883084846885386,0.11825231874211958,True
+r2_boundary.csv,lo_unit,interval (Monte Carlo),32,0.0064819827991644124,0.014266296259781612,True
+r2_boundary.csv,hi_unit,interval (Monte Carlo),32,0.12149570433999113,0.09843281819199606,True
+r2_strategies.csv,(rows),row match,74,0.0,,True
+r2_strategies.csv,cases,point,74,0.0,,True
+r2_strategies.csv,conflict_share,point,74,0.0,,True
+r2_strategies.csv,never_med,point,74,0.0,,True
+r2_strategies.csv,never_p90,point,74,0.0,,True
+r2_strategies.csv,never_fmed,point,74,0.0,,True
+r2_strategies.csv,never_fp90,point,74,0.0,,True
+r2_strategies.csv,always_med,point,74,0.0,,True
+r2_strategies.csv,always_p90,point,74,0.0,,True
+r2_strategies.csv,always_fmed,point,74,0.0,,True
+r2_strategies.csv,always_fp90,point,74,0.0,,True
+r2_strategies.csv,threshold_med,point,74,0.0,,True
+r2_strategies.csv,threshold_p90,point,74,0.0,,True
+r2_strategies.csv,threshold_fmed,point,74,0.0,,True
+r2_strategies.csv,threshold_fp90,point,74,0.0,,True
+r2_strategies.csv,shrink_med,point,74,0.0,,True
+r2_strategies.csv,shrink_p90,point,74,0.0,,True
+r2_strategies.csv,shrink_fmed,point,74,0.0,,True
+r2_strategies.csv,shrink_fp90,point,74,0.0,,True
+r2_strategies.csv,prior_med,point,74,0.0,,True
+r2_strategies.csv,prior_p90,point,74,0.0,,True
+r2_strategies.csv,prior_fmed,point,74,0.0,,True
+r2_strategies.csv,prior_fp90,point,74,0.0,,True
+r2_strategies.csv,seasonal_med,point,74,0.0,,True
+r2_strategies.csv,seasonal_p90,point,74,0.0,,True
+r2_strategies.csv,seasonal_fmed,point,74,0.0,,True
+r2_strategies.csv,seasonal_fp90,point,74,0.0,,True
+r2_strategies.csv,shrink_cc_med,point,74,0.0,,True
+r2_strategies.csv,shrink_cc_p90,point,74,0.0,,True
+r2_strategies.csv,shrink_cc_fmed,point,74,0.0,,True
+r2_strategies.csv,shrink_cc_fp90,point,74,0.0,,True
+r2_strategies.csv,thr067_med,point,74,0.0,,True
+r2_strategies.csv,thr067_p90,point,74,0.0,,True
+r2_strategies.csv,thr067_fmed,point,74,0.0,,True
+r2_strategies.csv,thr067_fp90,point,74,0.0,,True
+r2_strategies.csv,thr1_med,point,74,0.0,,True
+r2_strategies.csv,thr1_p90,point,74,0.0,,True
+r2_strategies.csv,thr1_fmed,point,74,0.0,,True
+r2_strategies.csv,thr1_fp90,point,74,0.0,,True
+r2_risk_metrics.csv,(rows),row match,1300,0.0,,True
+r2_risk_metrics.csv,cases,point,1300,0.0,,True
+r2_risk_metrics.csv,windows,point,1300,0.0,,True
+r2_risk_metrics.csv,pred,point,1300,0.0,,True
+r2_risk_metrics.csv,obs,point,1300,0.0,,True
+r2_risk_metrics.csv,brier,point,1300,0.0,,True
+r2_risk_metrics.csv,brier_ref,point,1300,0.0,,True
+r2_risk_metrics.csv,bias_pp,point,1300,0.0,,True
+r2_risk_metrics.csv,bss,point,1300,0.0,,True
+r2_risk_bins_k14.csv,(rows),row match,94,0.0,,True
+r2_risk_bins_k14.csv,cases,point,94,0.0,,True
+r2_risk_bins_k14.csv,windows,point,94,0.0,,True
+r2_risk_bins_k14.csv,weight,point,94,0.0,,True
+r2_risk_bins_k14.csv,pred,point,94,0.0,,True
+r2_risk_bins_k14.csv,obs,point,94,0.0,,True
+r2_variance_decomposition.csv,(rows),row match,35,0.0,,True
+r2_variance_decomposition.csv,mean_X,point,35,0.0,,True
+r2_variance_decomposition.csv,msq_le,point,35,0.0,,True
+r2_variance_decomposition.csv,vpost,point,35,0.0,,True
+r2_variance_decomposition.csv,var_X,point,35,0.0,,True
+r2_variance_decomposition.csv,var_B,point,35,0.0,,True
+r2_variance_decomposition.csv,two_cov,point,35,0.0,,True
+r2_variance_decomposition.csv,corr,point,35,0.0,,True
+r2_leave_one_site_out.csv,(rows),row match,7,0.0,,True
+r2_leave_one_site_out.csv,cases,point,7,0.0,,True
+r2_leave_one_site_out.csv,r50,point,7,0.0,,True
+r2_leave_one_site_out.csv,L2_never,point,7,0.0,,True
+r2_leave_one_site_out.csv,L2_always,point,7,0.0,,True
+r2_leave_one_site_out.csv,L2_shrink,point,7,0.0,,True
+r2_leave_one_site_out.csv,L2_shrink_cc,point,7,0.0,,True
+r2_leave_one_site_out.csv,L3_never,point,7,0.0,,True
+r2_leave_one_site_out.csv,L3_always,point,7,0.0,,True
+r2_leave_one_site_out.csv,L3_shrink,point,7,0.0,,True
+r2_leave_one_site_out.csv,L3_shrink_cc,point,7,0.0,,True
+r2_leave_one_site_out.csv,L4_never,point,7,0.0,,True
+r2_leave_one_site_out.csv,L4_always,point,7,0.0,,True
+r2_leave_one_site_out.csv,L4_shrink,point,7,0.0,,True
+r2_leave_one_site_out.csv,L4_shrink_cc,point,7,0.0,,True
+r2_qc_conflict.csv,(rows),row match,27,0.0,,True
+r2_qc_conflict.csv,cases,point,27,0.0,,True
+r2_qc_conflict.csv,never_med,point,27,0.0,,True
+r2_qc_conflict.csv,never_p90,point,27,0.0,,True
+r2_qc_conflict.csv,always_med,point,27,0.0,,True
+r2_qc_conflict.csv,always_p90,point,27,0.0,,True
+r2_qc_conflict.csv,shrink_med,point,27,0.0,,True
+r2_qc_conflict.csv,shrink_p90,point,27,0.0,,True
+r2_qc_conflict.csv,shrink_cc_med,point,27,0.0,,True
+r2_qc_conflict.csv,shrink_cc_p90,point,27,0.0,,True
+r2_external_strategies.csv,(rows),row match,10,0.0,,True
+r2_external_strategies.csv,cases,point,10,0.0,,True
+r2_external_strategies.csv,conflict_share,point,10,0.0,,True
+r2_external_strategies.csv,never_med,point,10,0.0,,True
+r2_external_strategies.csv,never_p90,point,10,0.0,,True
+r2_external_strategies.csv,never_fmed,point,10,0.0,,True
+r2_external_strategies.csv,never_fp90,point,10,0.0,,True
+r2_external_strategies.csv,always_med,point,10,0.0,,True
+r2_external_strategies.csv,always_p90,point,10,0.0,,True
+r2_external_strategies.csv,always_fmed,point,10,0.0,,True
+r2_external_strategies.csv,always_fp90,point,10,0.0,,True
+r2_external_strategies.csv,threshold_med,point,10,0.0,,True
+r2_external_strategies.csv,threshold_p90,point,10,0.0,,True
+r2_external_strategies.csv,threshold_fmed,point,10,0.0,,True
+r2_external_strategies.csv,threshold_fp90,point,10,0.0,,True
+r2_external_strategies.csv,shrink_med,point,10,0.0,,True
+r2_external_strategies.csv,shrink_p90,point,10,0.0,,True
+r2_external_strategies.csv,shrink_fmed,point,10,0.0,,True
+r2_external_strategies.csv,shrink_fp90,point,10,0.0,,True
+r2_external_strategies.csv,prior_med,point,10,0.0,,True
+r2_external_strategies.csv,prior_p90,point,10,0.0,,True
+r2_external_strategies.csv,prior_fmed,point,10,0.0,,True
+r2_external_strategies.csv,prior_fp90,point,10,0.0,,True
+r2_external_strategies.csv,seasonal_med,point,10,0.0,,True
+r2_external_strategies.csv,seasonal_p90,point,10,0.0,,True
+r2_external_strategies.csv,seasonal_fmed,point,10,0.0,,True
+r2_external_strategies.csv,seasonal_fp90,point,10,0.0,,True
+r2_external_strategies.csv,shrink_cc_med,point,10,0.0,,True
+r2_external_strategies.csv,shrink_cc_p90,point,10,0.0,,True
+r2_external_strategies.csv,shrink_cc_fmed,point,10,0.0,,True
+r2_external_strategies.csv,shrink_cc_fp90,point,10,0.0,,True
+r2_external_strategies.csv,thr067_med,point,10,0.0,,True
+r2_external_strategies.csv,thr067_p90,point,10,0.0,,True
+r2_external_strategies.csv,thr067_fmed,point,10,0.0,,True
+r2_external_strategies.csv,thr067_fp90,point,10,0.0,,True
+r2_external_strategies.csv,thr1_med,point,10,0.0,,True
+r2_external_strategies.csv,thr1_p90,point,10,0.0,,True
+r2_external_strategies.csv,thr1_fmed,point,10,0.0,,True
+r2_external_strategies.csv,thr1_fp90,point,10,0.0,,True
+r2_external_boot.csv,(rows),row match,10,0.0,,True
+r2_external_boot.csv,cases,point,10,0.0,,True
+r2_external_boot.csv,targets,point,10,0.0,,True
+r2_external_boot.csv,target_sites,point,10,0.0,,True
+r2_external_boot.csv,share_win,point,10,0.0,,True
+r2_external_boot.csv,frozen_r50_open,point,10,0.0,,True
+r2_external_boot.csv,frozen_rule_accuracy,point,10,0.0,,True
+r2_external_boot.csv,never_lo_site,interval (Monte Carlo),10,0.000550844262056302,0.003998478782192496,True
+r2_external_boot.csv,never_hi_site,interval (Monte Carlo),10,0.0052866325719039264,0.03837470883166797,True
+r2_external_boot.csv,never_lo_unit,interval (Monte Carlo),10,0.000550844262056302,0.004063209479320933,True
+r2_external_boot.csv,never_hi_unit,interval (Monte Carlo),10,0.0016438554433695907,0.012125621487276087,True
+r2_external_boot.csv,always_lo_site,interval (Monte Carlo),10,0.0,0.0,True
+r2_external_boot.csv,always_hi_site,interval (Monte Carlo),10,0.0006434274279076002,0.02076340271268254,True
+r2_external_boot.csv,always_lo_unit,interval (Monte Carlo),10,0.0006496898006250994,0.020985632401355966,True
+r2_external_boot.csv,always_hi_unit,interval (Monte Carlo),10,0.00039704555180240103,0.012824969683534889,True
+r2_external_boot.csv,shrink_lo_site,interval (Monte Carlo),10,0.0,0.0,True
+r2_external_boot.csv,shrink_hi_site,interval (Monte Carlo),10,0.0008132442915989024,0.026941611890687826,True
+r2_external_boot.csv,shrink_lo_unit,interval (Monte Carlo),10,2.6878927703997968e-05,0.0009330715244677697,True
+r2_external_boot.csv,shrink_hi_unit,interval (Monte Carlo),10,8.621731560895518e-06,0.0002992936436924937,True
+r2_external_boot.csv,shrink_cc_lo_site,interval (Monte Carlo),10,0.0005279212434841987,0.017548839841570213,True
+r2_external_boot.csv,shrink_cc_hi_site,interval (Monte Carlo),10,0.00010358380900970382,0.0034432705577332923,True
+r2_external_boot.csv,shrink_cc_lo_unit,interval (Monte Carlo),10,0.0005137014714986995,0.01804230806145668,True
+r2_external_boot.csv,shrink_cc_hi_unit,interval (Monte Carlo),10,0.0007511213996768962,0.026381010054314,True
+r2_external_table.csv,(rows),row match,10,0.0,,True
+r2_external_table.csv,cases,point,10,0.0,,True
+r2_external_table.csv,conflict_share,point,10,0.0,,True
+r2_external_table.csv,never_med,point,10,0.0,,True
+r2_external_table.csv,never_p90,point,10,0.0,,True
+r2_external_table.csv,never_fmed,point,10,0.0,,True
+r2_external_table.csv,never_fp90,point,10,0.0,,True
+r2_external_table.csv,always_med,point,10,0.0,,True
+r2_external_table.csv,always_p90,point,10,0.0,,True
+r2_external_table.csv,always_fmed,point,10,0.0,,True
+r2_external_table.csv,always_fp90,point,10,0.0,,True
+r2_external_table.csv,threshold_med,point,10,0.0,,True
+r2_external_table.csv,threshold_p90,point,10,0.0,,True
+r2_external_table.csv,threshold_fmed,point,10,0.0,,True
+r2_external_table.csv,threshold_fp90,point,10,0.0,,True
+r2_external_table.csv,shrink_med,point,10,0.0,,True
+r2_external_table.csv,shrink_p90,point,10,0.0,,True
+r2_external_table.csv,shrink_fmed,point,10,0.0,,True
+r2_external_table.csv,shrink_fp90,point,10,0.0,,True
+r2_external_table.csv,prior_med,point,10,0.0,,True
+r2_external_table.csv,prior_p90,point,10,0.0,,True
+r2_external_table.csv,prior_fmed,point,10,0.0,,True
+r2_external_table.csv,prior_fp90,point,10,0.0,,True
+r2_external_table.csv,seasonal_med,point,10,0.0,,True
+r2_external_table.csv,seasonal_p90,point,10,0.0,,True
+r2_external_table.csv,seasonal_fmed,point,10,0.0,,True
+r2_external_table.csv,seasonal_fp90,point,10,0.0,,True
+r2_external_table.csv,shrink_cc_med,point,10,0.0,,True
+r2_external_table.csv,shrink_cc_p90,point,10,0.0,,True
+r2_external_table.csv,shrink_cc_fmed,point,10,0.0,,True
+r2_external_table.csv,shrink_cc_fp90,point,10,0.0,,True
+r2_external_table.csv,thr067_med,point,10,0.0,,True
+r2_external_table.csv,thr067_p90,point,10,0.0,,True
+r2_external_table.csv,thr067_fmed,point,10,0.0,,True
+r2_external_table.csv,thr067_fp90,point,10,0.0,,True
+r2_external_table.csv,thr1_med,point,10,0.0,,True
+r2_external_table.csv,thr1_p90,point,10,0.0,,True
+r2_external_table.csv,thr1_fmed,point,10,0.0,,True
+r2_external_table.csv,thr1_fp90,point,10,0.0,,True
+r2_external_table.csv,e0_med,point,10,0.0,,True
+r2_external_table.csv,targets,point,10,0.0,,True
+r2_external_table.csv,target_sites,point,10,0.0,,True
+r2_external_table.csv,share_win,point,10,0.0,,True
+r2_external_table.csv,frozen_rule_accuracy,point,10,0.0,,True
+r2_external_table.csv,never_lo,interval (Monte Carlo),10,0.000550844262056302,0.003998478782192496,True
+r2_external_table.csv,never_hi,interval (Monte Carlo),10,0.0052866325719039264,0.03837470883166797,True
+r2_external_table.csv,always_lo,interval (Monte Carlo),10,0.0,0.0,True
+r2_external_table.csv,always_hi,interval (Monte Carlo),10,0.0006434274279076002,0.02076340271268254,True
+r2_external_table.csv,shrink_lo,interval (Monte Carlo),10,0.0,0.0,True
+r2_external_table.csv,shrink_hi,interval (Monte Carlo),10,0.0008132442915989024,0.026941611890687826,True
+r2_external_table.csv,shrink_cc_lo,interval (Monte Carlo),10,0.0005279212434841987,0.017548839841570213,True
+r2_external_table.csv,shrink_cc_hi,interval (Monte Carlo),10,0.00010358380900970382,0.0034432705577332923,True
+r2_external_table.csv,frozen_r50,point,10,0.0,,True
+r2_external_table.csv,risk_pred_5,point,10,0.0,,True
+r2_external_table.csv,risk_obs_5,point,10,0.0,,True
+r2_external_table.csv,refit_r50,point,10,0.0,,True
+r2_external_L2x_eligibility.csv,(rows),row match,9,0.0,,True
+r2_external_L2x_eligibility.csv,tmod_share,point,9,0.0,,True
+r2_external_L2x_eligibility.csv,days_year_A,point,9,0.0,,True
+r2_external_L2x_eligibility.csv,days_year_B,point,9,0.0,,True
+r2_external_coverage.csv,(rows),row match,9,0.0,,True
+r2_external_coverage.csv,valid_hours,point,9,0.0,,True
+r2_external_coverage.csv,daylight_hours,point,9,0.0,,True
+r2_external_coverage.csv,coverage,point,9,0.0,,True
+r2_external_coverage.csv,valid_days,point,9,0.0,,True
+r3_paired_bootstrap.csv,(rows),row match,100,0.0,,True
+r3_paired_bootstrap.csv,cases,point,100,0.0,,True
+r3_paired_bootstrap.csv,sites,point,100,0.0,,True
+r3_paired_bootstrap.csv,med_diff,point,100,0.0,,True
+r3_paired_bootstrap.csv,mean_diff,point,100,0.0,,True
+r3_paired_bootstrap.csv,share_a_better,point,100,0.0,,True
+r3_paired_bootstrap.csv,lo,interval (Monte Carlo),100,0.04142943613271499,,True
+r3_paired_bootstrap.csv,hi,interval (Monte Carlo),100,0.006774443179648704,,True
+r3_paired_bootstrap.csv,mean_lo,interval (Monte Carlo),100,0.007154562965336342,0.06779935528451045,True
+r3_paired_bootstrap.csv,mean_hi,interval (Monte Carlo),100,0.004036596644017287,0.0661363636363666,True
+r3_paired_tail.csv,(rows),row match,48,0.0,,True
+r3_paired_tail.csv,cases,point,48,0.0,,True
+r3_paired_tail.csv,sites,point,48,0.0,,True
+r3_paired_tail.csv,p90_a,point,48,0.0,,True
+r3_paired_tail.csv,p90_b,point,48,0.0,,True
+r3_paired_tail.csv,diff,point,48,0.0,,True
+r3_paired_tail.csv,lo,interval (Monte Carlo),48,0.0036224427871291986,,True
+r3_paired_tail.csv,hi,interval (Monte Carlo),48,0.00732518012451,,True
+r3_paired_tail.csv,share_boot_a_lower,point,48,0.033237089754056204,,False
+r3_external_no_shared_site.csv,(rows),row match,10,0.0,,True
+r3_external_no_shared_site.csv,cases,point,10,0.0,,True
+r3_external_no_shared_site.csv,conflict_share,point,10,0.0,,True
+r3_external_no_shared_site.csv,never_med,point,10,0.0,,True
+r3_external_no_shared_site.csv,never_p90,point,10,0.0,,True
+r3_external_no_shared_site.csv,never_fmed,point,10,0.0,,True
+r3_external_no_shared_site.csv,never_fp90,point,10,0.0,,True
+r3_external_no_shared_site.csv,always_med,point,10,0.0,,True
+r3_external_no_shared_site.csv,always_p90,point,10,0.0,,True
+r3_external_no_shared_site.csv,always_fmed,point,10,0.0,,True
+r3_external_no_shared_site.csv,always_fp90,point,10,0.0,,True
+r3_external_no_shared_site.csv,threshold_med,point,10,0.0,,True
+r3_external_no_shared_site.csv,threshold_p90,point,10,0.0,,True
+r3_external_no_shared_site.csv,threshold_fmed,point,10,0.0,,True
+r3_external_no_shared_site.csv,threshold_fp90,point,10,0.0,,True
+r3_external_no_shared_site.csv,shrink_med,point,10,0.0,,True
+r3_external_no_shared_site.csv,shrink_p90,point,10,0.0,,True
+r3_external_no_shared_site.csv,shrink_fmed,point,10,0.0,,True
+r3_external_no_shared_site.csv,shrink_fp90,point,10,0.0,,True
+r3_external_no_shared_site.csv,prior_med,point,10,0.0,,True
+r3_external_no_shared_site.csv,prior_p90,point,10,0.0,,True
+r3_external_no_shared_site.csv,prior_fmed,point,10,0.0,,True
+r3_external_no_shared_site.csv,prior_fp90,point,10,0.0,,True
+r3_external_no_shared_site.csv,seasonal_med,point,10,0.0,,True
+r3_external_no_shared_site.csv,seasonal_p90,point,10,0.0,,True
+r3_external_no_shared_site.csv,seasonal_fmed,point,10,0.0,,True
+r3_external_no_shared_site.csv,seasonal_fp90,point,10,0.0,,True
+r3_external_no_shared_site.csv,shrink_cc_med,point,10,0.0,,True
+r3_external_no_shared_site.csv,shrink_cc_p90,point,10,0.0,,True
+r3_external_no_shared_site.csv,shrink_cc_fmed,point,10,0.0,,True
+r3_external_no_shared_site.csv,shrink_cc_fp90,point,10,0.0,,True
+r3_external_no_shared_site.csv,thr067_med,point,10,0.0,,True
+r3_external_no_shared_site.csv,thr067_p90,point,10,0.0,,True
+r3_external_no_shared_site.csv,thr067_fmed,point,10,0.0,,True
+r3_external_no_shared_site.csv,thr067_fp90,point,10,0.0,,True
+r3_external_no_shared_site.csv,thr1_med,point,10,0.0,,True
+r3_external_no_shared_site.csv,thr1_p90,point,10,0.0,,True
+r3_external_no_shared_site.csv,thr1_fmed,point,10,0.0,,True
+r3_external_no_shared_site.csv,thr1_fp90,point,10,0.0,,True
+r3_external_no_shared_site.csv,targets,point,10,0.0,,True
+r3_external_no_shared_site_risk.csv,(rows),row match,200,0.0,,True
+r3_external_no_shared_site_risk.csv,cases,point,200,0.0,,True
+r3_external_no_shared_site_risk.csv,windows,point,200,0.0,,True
+r3_external_no_shared_site_risk.csv,pred,point,200,0.0,,True
+r3_external_no_shared_site_risk.csv,obs,point,200,0.0,,True
+r3_external_no_shared_site_risk.csv,brier,point,200,0.0,,True
+r3_external_no_shared_site_risk.csv,brier_ref,point,200,0.0,,True
+r3_external_no_shared_site_risk.csv,bias_pp,point,200,0.0,,True
+r3_external_no_shared_site_risk.csv,bss,point,200,0.0,,True
+r3_prior_schemes_core.csv,(rows),row match,30,0.0,,True
+r3_prior_schemes_core.csv,cases,point,30,0.0,,True
+r3_prior_schemes_core.csv,lsto_shrink,point,30,0.0,,True
+r3_prior_schemes_core.csv,loto_shrink,point,30,0.0,,True
+r3_prior_schemes_core.csv,lsto_cc,point,30,0.0,,True
+r3_prior_schemes_core.csv,loto_cc,point,30,0.0,,True
+rev_thermal_exact.csv,(rows),row match,95,0.0,,True
+rev_thermal_exact.csv,gamma,point,95,0.0,,True
+rev_thermal_exact.csv,dT_G,point,95,0.0,,True
+rev_thermal_exact.csv,dT_W,point,95,0.0,,True
+rev_thermal_exact.csv,Tbar_W,point,95,0.0,,True
+rev_thermal_exact.csv,e_model,point,95,0.0,,True
+rev_thermal_exact.csv,e_first,point,95,0.0,,True
+rev_thermal_exact.csv,e_firstW,point,95,0.0,,True
+rev_thermal_exact.csv,e_exact,point,95,0.0,,True
+rev_coverage.csv,(rows),row match,12,0.0,,True
+rev_coverage.csv,valid_hours,point,12,0.0,,True
+rev_coverage.csv,daylight_hours,point,12,0.0,,True
+rev_coverage.csv,coverage,point,12,0.0,,True
+rev_coverage.csv,valid_days,point,12,0.0,,True

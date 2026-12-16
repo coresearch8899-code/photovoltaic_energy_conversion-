@@ -1,0 +1,10 @@
+unit,site,tmod_share,days_year_A,days_year_B,L2x_used
+2,site_2,0.9978083283522614,347,207,True
+33,site_4,1.0,351,321,True
+36,site_36,0.0,0,0,False
+1229,site_1229,1.0,362,362,True
+1230,site_1230,0.0,0,0,False
+1231,site_1231,0.0,0,0,False
+1277,site_1277,1.0,314,150,False
+1419,site_1419,0.0,0,0,False
+3,site_2,1.0,355,222,True

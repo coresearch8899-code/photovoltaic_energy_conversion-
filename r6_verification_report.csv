@@ -1,0 +1,9 @@
+item,criterion,result,passed
+Open transfer count,205 open cases (229 in total),205 open + 24 restricted = 229,True
+Restricted data access,no restricted folder or unit in the open-only run,data_restricted present: False; restricted units in open-run case table: none,True
+Prior contamination,check_leakage.py passes in both runs,"full 9/9, open-only 8/8 checks passed",True
+Point-estimate agreement,|diff| <= 1e-9 + 1e-7|x| on every open-level row,"381/381 columns, 2200/2200 rows; max |diff| 0.0e+00",True
+Bootstrap agreement,"same seed and protocol: interval limits identical (per-analysis random streams, R6)",70/70 interval columns identical; max |diff| 0.0e+00,True
+Case IDs,identical stable case keys (level:source>target) of all open cases in both runs,"205 of 205 open keys matched; only in full run 0, only in open run 0 (integer case numbers are run-local and not compared)",True
+Bootstrap weight rule,"M_s if source site = target site, else M_s*M_t (explicit loop vs engine)",207/207 designs identical (incl. 3265 same-site cases),True
+Output files,SHA-256 of every compared table; open-level content hashed in both runs,24/24 tables with identical open-level content hash,True

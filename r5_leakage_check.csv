@@ -1,0 +1,10 @@
+check,items,failures,passed,detail
+"LSTO priors L2-L4 (open pool, own case and shared units excluded)",106,0,True,max |diff| 9.8e-17
+L2r prior = all open L2 cases,4,0,True,max |diff| 1.0e-16; pool 16 open cases
+L5 prior = all open L4 cases,20,0,True,max |diff| 9.0e-17; pool 78 open cases
+L2x prior frozen = all open L2 cases,8,0,True,max |diff| 1.0e-16
+L4x prior frozen = all open L4 cases,90,0,True,max |diff| 9.0e-17
+L3: sigma_k^2 identical for all targets of a source,20,0,True,max spread 0.0e+00
+L4: sigma_k^2 identical for all targets of a source,50,0,True,max spread 0.0e+00
+L5: sigma_k^2 identical for all targets of a source,50,0,True,max spread 0.0e+00
+boundary fit on open L2-L4 cases only,106,0,True,"fit cases 106, open L2-L4 cases 106"
